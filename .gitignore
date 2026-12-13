@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+*.xcodeproj
+DerivedData/
+GlowBobbin*.app/
+*.dmg
+dist/
+
+# Test skin scratch
+*.wsz
+_skinsrc/
