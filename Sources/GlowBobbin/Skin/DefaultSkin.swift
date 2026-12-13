@@ -183,7 +183,7 @@ final class DefaultSkin: Skin {
     }
 
     private func makeTitlebar(active: Bool) -> NSImage {
-        makeTitlebar(active: active, title: "A Q U A A M P")
+        makeTitlebar(active: active, title: "G L O W B O B B I N")
     }
 
     private func makeTitlebar(active: Bool, title: String) -> NSImage {
